@@ -523,3 +523,12 @@ test('分類顏色、首頁待辦卡、報表點進去看交易', async () => {
   assert.match(await page.textContent('#pages .hero-card'), /NT\$824.*1 筆交易/s);
   assert.deepEqual(errors, []);
 });
+
+test('安裝頁顯示給家人掃描的 QR Code', async () => {
+  const { page, errors } = await openApp();
+  await ui(page).tab('settings');
+  await page.click('[data-k=install]');
+  await page.waitForFunction(() => { const i = document.querySelector('#pages img.qr-card'); return i && i.complete && i.naturalWidth > 0; });
+  assert.equal(await page.$eval('#pages img.qr-card', i => i.naturalWidth), 1080);
+  assert.deepEqual(errors, []);
+});

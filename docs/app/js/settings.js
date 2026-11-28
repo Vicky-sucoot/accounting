@@ -335,7 +335,11 @@ function openInstallHelp() {
   pushPage({
     title: '安裝與離線使用',
     render(body) {
-      body.innerHTML = '<div class="sec"><div class="group help"><div class="row stack">' +
+      body.innerHTML =
+        '<div class="sec"><div class="sec-h"><span>給家人掃描安裝</span></div><div class="group"><div class="row stack" style="justify-items:center">' +
+        '<img class="qr-card" src="../qr/app-qrcode.png" alt="多幣記帳安裝 QR Code，網址 https://vicky-sucoot.github.io/accounting/app/" width="540" height="750">' +
+        '</div></div><div class="sec-f">把手機拿給對方，用對方 iPhone 的相機掃描即可。每個人的資料只存在自己的手機，彼此看不到。</div></div>' +
+        '<div class="sec"><div class="group help"><div class="row stack">' +
         (isStandalone() ? '<p>✅ 已從主畫面開啟，可以離線使用。</p>' : '') +
         '<b>iPhone（Safari）</b><ol><li>用 Safari 開啟這個網址</li><li>點下方「分享」按鈕</li><li>選「加入主畫面」→「新增」</li><li>之後從主畫面圖示開啟</li></ol>' +
         '<b>Android（Chrome）</b><ol><li>點右上角選單</li><li>選「安裝應用程式」或「加到主畫面」</li></ol></div></div></div>' +

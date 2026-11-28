@@ -56,6 +56,11 @@ tests/                計算、結構與瀏覽器操作測試
 - Face ID 透過瀏覽器的通行金鑰（WebAuthn）驗證；預算通知需先加入主畫面（iOS 16.4+），且只在開啟 App 時檢查。
 - 備份檔格式與原生版相同，可以互相還原。
 
+## 掃描安裝
+
+- App 安裝 QR Code：[`docs/qr/app-qrcode.png`](docs/qr/app-qrcode.png)（也顯示在 App「設定 → 安裝與離線使用」與規劃網頁）
+- 實機測試清單 QR Code：[`docs/qr/checklist-qrcode.png`](docs/qr/checklist-qrcode.png)
+
 ## 實機測試清單
 
 用 iPhone 開啟 **https://vicky-sucoot.github.io/accounting/checklist.html**，逐項試用 App 並標記「正常／有問題」，最後按「複製回報」把結果貼回來。結果只存在該支手機。

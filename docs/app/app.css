@@ -324,3 +324,6 @@ button.todo-row:active { background: var(--surface2); }
 .todo-row .chev { color: var(--muted); font-size: 20px; }
 .todo-row .x { border: 0; background: none; color: var(--muted); font-size: 20px; padding: 4px 6px; }
 .btn.sm { padding: 7px 12px; font-size: 13.5px; border-radius: 9px; white-space: nowrap; }
+
+/* 安裝 QR Code 卡片 */
+.qr-card { display: block; width: 100%; max-width: 320px; height: auto; border-radius: 16px; }
